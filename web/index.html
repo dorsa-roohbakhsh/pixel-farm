@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixel farm desktop</title>
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<canvas id="world" aria-label="A small pixel farm. The buildings are your folders."></canvas>
+<div id="labels"></div>
+<header id="bar"><nav><b id="apple" aria-hidden="true"></b><b>Finder</b><span>File</span><span>Edit</span><span>View</span><span>Go</span><span>Window</span><span>Help</span></nav><div><button id="sound" aria-label="Sound"></button><span id="barTime"></span></div></header>
+<section id="quests" class="panel" aria-label="Today on the farm"><h2>Today</h2><ul></ul></section>
+<section id="clock" class="panel" aria-label="Clock"><button id="sky" aria-label="Day or night"></button><div><time id="time"></time><p id="date"></p></div><p id="coins"><i></i><b></b></p></section>
+<div id="windows"></div>
+<div id="note" role="status"></div>
+<footer id="dock" class="panel" aria-label="Dock"></footer>
+<script src="host.js"></script>
+<script src="sprites.js"></script>
+<script src="icons.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

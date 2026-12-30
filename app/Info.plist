@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>com.pixelfarm.desktop</string>
+<key>CFBundleName</key><string>Pixel Farm</string>
+<key>CFBundleDisplayName</key><string>Pixel Farm</string>
+<key>CFBundleExecutable</key><string>PixelFarm</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>LSUIElement</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSDesktopFolderUsageDescription</key><string>Files on your Desktop appear on the grass, so you can carry them to a farm building.</string>
+<key>NSDocumentsFolderUsageDescription</key><string>Only used if you drag a file from Documents onto the farm.</string>
+<key>NSDownloadsFolderUsageDescription</key><string>Only used if you drag a download onto the farm.</string>
+</dict></plist>
